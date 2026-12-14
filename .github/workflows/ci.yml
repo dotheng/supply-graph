@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.23.x'
+          cache: true
+      - name: Test
+        run: go test ./...
+      - name: Validate sample scenarios
+        run: |
+          go run ./cmd/supply-graph validate --dataset datasets/lithium-battery --scenario datasets/lithium-battery/scenarios/chile-port-closure.json
+          go run ./cmd/supply-graph validate --dataset datasets/lithium-battery --scenario datasets/lithium-battery/scenarios/china-refinery-outage.json
+      - name: Build
+        run: go build ./...

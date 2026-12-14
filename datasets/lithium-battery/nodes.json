@@ -1,0 +1,10 @@
+[
+  {"id":"brine-cl","name":"Lithium brine extraction","kind":"origin","region":"CL","buffer_days":12},
+  {"id":"spodumene-au","name":"Spodumene mining","kind":"origin","region":"AU","buffer_days":9},
+  {"id":"refinery-cn","name":"Lithium chemical refining","kind":"refinery","region":"CN","buffer_days":8},
+  {"id":"cathode-kr","name":"Cathode active material","kind":"processor","region":"KR","buffer_days":7},
+  {"id":"anode-cn","name":"Anode material","kind":"processor","region":"CN","buffer_days":6},
+  {"id":"cell-vn","name":"Battery cell manufacturing","kind":"factory","region":"VN","buffer_days":5},
+  {"id":"pack-de","name":"Battery pack integration","kind":"factory","region":"DE","buffer_days":4},
+  {"id":"ev-eu","name":"Electric vehicle assembly","kind":"market","region":"EU","buffer_days":10}
+]

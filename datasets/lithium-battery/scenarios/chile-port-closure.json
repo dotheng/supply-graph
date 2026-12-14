@@ -1,0 +1,7 @@
+{
+  "name": "chile-port-closure",
+  "horizon_days": 120,
+  "shocks": [
+    {"target_node":"brine-cl","severity":0.9,"start_day":1,"duration_days":18}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {"id":"mine","name":"Example mine","kind":"origin","region":"XX","buffer_days":2},
+    {"id":"factory","name":"Example factory","kind":"factory","region":"YY","buffer_days":1}
+  ],
+  "edges": [
+    {"from":"mine","to":"factory","share":1.0,"lead_time_days":1,"mode":"road"}
+  ],
+  "scenario": {
+    "name":"example-shock",
+    "horizon_days":10,
+    "shocks":[
+      {"target_node":"mine","severity":1.0,"start_day":1,"duration_days":4}
+    ]
+  }
+}

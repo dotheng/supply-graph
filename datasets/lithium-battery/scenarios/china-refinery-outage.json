@@ -1,0 +1,7 @@
+{
+  "name": "china-refinery-outage",
+  "horizon_days": 120,
+  "shocks": [
+    {"target_node":"refinery-cn","severity":1.0,"start_day":12,"duration_days":21}
+  ]
+}

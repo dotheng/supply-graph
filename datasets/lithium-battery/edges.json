@@ -1,0 +1,9 @@
+[
+  {"from":"brine-cl","to":"refinery-cn","share":0.55,"lead_time_days":32,"mode":"sea"},
+  {"from":"spodumene-au","to":"refinery-cn","share":0.45,"lead_time_days":18,"mode":"sea"},
+  {"from":"refinery-cn","to":"cathode-kr","share":1.0,"lead_time_days":5,"mode":"sea"},
+  {"from":"cathode-kr","to":"cell-vn","share":0.65,"lead_time_days":4,"mode":"sea"},
+  {"from":"anode-cn","to":"cell-vn","share":0.35,"lead_time_days":3,"mode":"sea"},
+  {"from":"cell-vn","to":"pack-de","share":1.0,"lead_time_days":21,"mode":"sea"},
+  {"from":"pack-de","to":"ev-eu","share":1.0,"lead_time_days":2,"mode":"road"}
+]
